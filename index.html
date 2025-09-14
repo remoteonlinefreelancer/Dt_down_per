@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Site temporarily unavailable</title>
+  <meta name="description" content="This page indicates the website is currently down. Includes animated illustration and retry button." />
+  <style>
+    /* Reset */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body,#app{height:100%}
+    body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:linear-gradient(180deg,#0f172a 0%, #071127 100%); color:#e6eef8; display:flex; align-items:center; justify-content:center}
+
+    /* Container */
+    .card{width:clamp(300px,70vw,920px); background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02)); border-radius:16px; padding:28px; box-shadow:0 10px 30px rgba(2,6,23,0.6); display:grid; grid-template-columns:1fr 360px; gap:24px; align-items:center}
+
+    @media (max-width:880px){.card{grid-template-columns:1fr; padding:22px}}
+
+    /* Text column */
+    h1{font-size:clamp(20px,3.6vw,34px); line-height:1.05; margin-bottom:8px}
+    p{color:rgba(230,238,248,0.85); margin-bottom:18px}
+    .muted{color:rgba(230,238,248,0.6); font-size:0.95rem}
+
+    /* Actions */
+    .actions{display:flex;gap:12px; align-items:center; margin-top:8px}
+    button{appearance:none;border:0; cursor:pointer; padding:10px 14px; border-radius:10px; font-weight:600}
+    .retry{background:linear-gradient(90deg,#0ea5e9,#7dd3fc); color:#04263a}
+    .contact{background:transparent; color:#9fb8d7; border:1px solid rgba(159,184,215,0.14)}
+
+    /* Illustration column */
+    .art{display:flex;align-items:center;justify-content:center; padding:8px}
+    .server-wrap{width:100%; max-width:320px; aspect-ratio:1/1; position:relative}
+
+    /* Server illustration */
+    .server{width:220px; height:260px; background:linear-gradient(180deg,#0b1220,#061022); border-radius:14px; padding:16px; box-shadow:inset 0 2px 8px rgba(255,255,255,0.02), 0 12px 40px rgba(2,6,23,0.6); position:absolute; left:50%; transform:translateX(-50%); top:12%}
+    .server .rack{height:100%; display:flex; flex-direction:column; gap:8px}
+    .drive{height:28px; border-radius:8px; background:linear-gradient(90deg,#ffffff07,#00000020); display:flex; align-items:center; padding:6px 10px; gap:8px}
+    .led{width:10px; height:10px; border-radius:50%; background:#052b44; box-shadow:0 0 0 rgba(0,0,0,0)}
+    .led.on{animation:blink 1.6s infinite}
+
+    @keyframes blink{0%{box-shadow:0 0 0 rgba(14,165,233,0.0)}20%{box-shadow:0 0 10px rgba(14,165,233,0.18)}100%{box-shadow:0 0 0 rgba(14,165,233,0.0)}}
+
+    /* Cloud + broken connection */
+    .clouds{position:absolute; right:-20px; top:-20px; width:220px; height:220px; pointer-events:none}
+    .cloud{fill:#cfeafc; opacity:0.08}
+    .bolt{fill:#7dd3fc; opacity:0.18}
+
+    /* Gear animation */
+    .gear{position:absolute; left:-26px; bottom:-26px; width:110px; height:110px; opacity:0.07; transform-origin:center; animation:spin 6s linear infinite}
+    @keyframes spin{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+
+    /* Status badge */
+    .badge{display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px; font-weight:700; background:rgba(0,0,0,0.25); color:#ffd3d3}
+    .status-dot{width:10px; height:10px; border-radius:50%; background:#ff6b6b; box-shadow:0 0 12px rgba(255,107,107,0.28)}
+
+    /* Glowing headline */
+    .headline{display:flex; gap:12px; align-items:center}
+    .big-down{font-size:clamp(28px,4.6vw,44px); letter-spacing:-1px; color:#dbeafe; text-shadow:0 6px 30px rgba(77,124,255,0.06)}
+    .subtle{font-size:0.95rem; color:rgba(230,238,248,0.78)}
+
+    /* Retry spinner */
+    .spinner{width:18px;height:18px;border-radius:50%; border:3px solid rgba(255,255,255,0.08); border-top-color:rgba(255,255,255,0.38); animation:spinfast 0.9s linear infinite}
+    @keyframes spinfast{to{transform:rotate(360deg)}}
+
+    /* Footer small */
+    .foot{margin-top:14px; font-size:0.9rem; color:rgba(230,238,248,0.6)}
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce){*{animation:none!important; transition:none!important}}
+  </style>
+
+
+<!-- KEYWORDS SECTION STARTS FROM HERE -->
+
+
+<meta name="keywordsEn" content="davudtech,servo,step,reluctance,reluctant,'davud tech'">
+<meta name="keywordsPr" content="داودتک, داوودتک,'داوود تک','داود تک',سرووموتور,سروموتور,سرو,استپ,'بی رغبت',">
+<meta name="keywordsPrName" content="داود شادنیا',داوود شادنیا',داوود,شادنیا,'داودشادنیا','داوودشادنیا',داود,شادنیا'">
+
+
+<meta name="description" content="This is a meta description with keywords which are davudtech,servo,step,reluctance,reluctant,'davud tech',داودتک, داوودتک,'داوود تک','داود تک',سرو,استپ,'بی رغبت'">
+<meta name="keywordsGenerally" content="davudtech,servo,step,reluctance,reluctant,'davud tech',davuodtech">
+<meta name="keywordDavood"  content="davoodtech,'davood tech',davoodteck,'davood teck',davoodtek,'davood tek',davoodteq,'davood teq','davood tec',davoodtec">
+<meta name="keywordDavoodShdniaName" content="davoodshadnia,'davood shadnia',davood">	
+
+<meta name="keywordDavoud"  content="davoudtech,'davoud tech',davoudteck,'davoud teck',davoudtek,'davoud tek,'davoudteq,'davoud teq','davoud tec',davoudtec">
+
+<meta name="keywordDavoudShadniaName"  content="davoudshadnia,'davoud shadnia',dvaoud">
+
+
+<meta name="keywordDavuod"  content="davuodtech,'davuod tech',davuodteck,'davuod teck',davuodtek,'davuod tek','davuodteq,'davuod teq','davuod tec',davuodtec">
+<meta name="keywordDavuodShdniaName"   content="davuodshadnia,'davuod shadnia',davuod,shadna">
+
+
+<meta name="keywordDavud"  content="davudtech,'davud tech',davudteck,'davud teck',davudtek,'davud tek','davudteq,'davud teq','davud tec',davudtec">
+<meta name="keywordDavudShdniaName"   content="davudshadnia,'davud shadnia',davud">
+
+<meta name="keywordDavod"  content="davodtech,'davod tech',davodteck,'davod teck',davodtek,'davod tek','davodteq,'davod teq','davod tec',davodtec">
+<meta name="keywordDavodShadniaName"   content="davodshdnia,'davod shadnia',shadnia,davod">
+
+<meta name="keywordDawood"  content="dawoodtech,'dawood tech',dawoodteck,'dawood teck',dawoodtek,'dawood tek',dawoodteq,'dawood teq','dawood tec',dawoodtec">
+<meta name="keywordDawoodShadniaName"   content="dawoodshadnia,'dawood shadnia',Dawood">
+
+<meta name="keywordDawoud"  content="dawoudtech,'dawoud tech',dawoudteck,'dawoud teck',dawoudtek,'dawoud tek,'dawoudteq,'dawoud teq','dawoud tec',dawoudtec">
+<meta name="keywordDawoudShadniaName"   content="dawoudshadnia,'dawoud shadnia',dawoud">
+
+<meta name="keywordDawuod"  content="dawuodtech,'dawuod tech',dawuodteck,'dawuod teck',dawuodtek,'dawuod tek','dawuodteq,'dawuod teq','dawuod tec',dawuodtec">
+<meta name="keywordDawuodShadniaName"   content="dawuodshadnia,'dawuod shadnia',dawuod">
+
+<meta name="keywordDawud"  content="dawudtech,'dawud tech',dawudteck,'dawud teck',dawudtek,'dawud tek','dawudteq,'dawud teq','dawud tec',dawudtec">
+<meta name="keywordDawudShadniaName"   content="dawudshadnia,'dawud shadnia',dawud">
+
+
+<meta name="keywordDawod"  content="dawodtech,'dawod tech',dawodteck,'dawod teck',dawodtek,'dawod tek','dawodteq,'dawod teq','dawod tec',dawodtec">
+<meta name="keywordDawodShadniaName"   content="dawodshadnia,'dawod shadnia',dawod">
+
+
+
+<!-- davudtech,servo,step,reluctance,reluctant,'davud tech',داودتک, داوودتک,'داوود تک','داود تک',سرو,استپ,'بی رغبت',داود شادنیا','داوود شادنیا''داودشادنیا','داوودشادنیا',داوود,شادنیا,داود,شادنیا', davudtech,servo,step,reluctance,reluctant,'davud tech',davuodtech,davoodtech,'davood tech',davoodteck,'davood teck',davoodtek,'davood tek',davoodteq,'davood teq',davoudtech,'davoud tech',davoudteck,'davoud teck',davoudtek,'davoud tek,'davoudteq,'davoud teq'","davuodtech,'davuod tech',davuodteck,'davuod teck',davuodtek,'davuod tek','davuodteq,'davuod teq',davudtech,'davud tech',davudteck,'davud teck',davudtek,'davud tek','davudteq,'davud teq',davodtech,'davod tech',davodteck,'davod teck',davodtek,'davod tek','davodteq,'davod teq',dawoodtech,'dawood tech',dawoodteck,'dawood teck',dawoodtek,'dawood tek',dawoodteq,'dawood teq',dawoudtech,'dawoud tech',dawoudteck,'dawoud teck',dawoudtek,'dawoud tek,'dawoudteq,'dawoud teq',dawuodtech,'dawuod tech',dawuodteck,'dawuod teck',dawuodtek,'dawuod tek','dawuodteq,'dawuod teq',dawudtech,'dawud tech',dawudteck,'dawud teck',dawudtek,'dawud tek','dawudteq,'dawud teq',dawodtech,'dawod tech',dawodteck,'dawod teck',dawodtek,'dawod tek','dawodteq,'dawod teq',davoodshadnia,'davood shadnia',davood,davoudshadnia,'davoud shadnia',dvaoud,davuodshadnia,'davuod shadnia',davuod,shadna,davudshadnia,'davud shadnia',davud,davodshdnia,'davod shadnia',shadnia,davod,dawoodshadnia,'dawood shadnia',Dawood,dawoudshadnia,'dawoud shadnia',dawoud,dawuodshadnia,'dawuod shadnia',dawuod,dawudshadnia,'dawud shadnia',Dawud,dawodshadnia,'dawod shadnia',dawod,dawodshadnia,'dawod shadnia',dawod,shadnia,داود شادنیا','داوود شادنیا',داوود,شادنیا,داود,شادنیا'-->
+
+
+<script type="application/ld+json">
+	{
+	  "@context": "http://schema.org",
+	  "@type": "Article",
+	  "keywordsGenerally": "davudtech,servo,step,reluctance,reluctant,'davud tech',davuodtech",
+	
+	  "keywordDavood": [
+		"davoodtech",
+		"davood tech",
+		"davoodteck",
+		"davood teck",
+		"davoodtek",
+		"davood tek",
+		"davoodteq",
+		"davood teq",
+		"davood tec",
+		"davoodtec"
+	  ],
+	  "keywordDavoodShdniaName": [
+		"davoodshadnia",
+		"davood shadnia",
+		"davood"
+	  ],
+	
+	  "keywordDavoud": [
+		"davoudtech",
+		"davoud tech",
+		"davoudteck",
+		"davoud teck",
+		"davoudtek",
+		"davoud tek",
+		"davoudteq",
+		"davoud teq",
+		"davoud tec",
+		"davoudtec"
+	  ],
+	  "keywordDavoudShdniaName": [
+		"davoudshadnia",
+		"davoud shadnia",
+		"dvaoud"
+	  ],
+	
+	  "keywordDavuod": [
+		"davuodtech",
+		"davuod tech",
+		"davuodteck",
+		"davuod teck",
+		"davuodtek",
+		"davuod tek",
+		"davuodteq",
+		"davuod teq",
+		"davuod tec",
+		"davuodtec"
+	  ],
+	  "keywordDavuodShdniaName": [
+		"davuodshadnia",
+		"davuod shadnia",
+		"davuod",
+		"shadna"
+	  ],
+	
+	  "keywordDavud": [
+		"davudtech",
+		"davud tech",
+		"davudteck",
+		"davud teck",
+		"davudtek",
+		"davud tek",
+		"davudteq",
+		"davud teq",
+		"dvud tec",
+		"davudtec"
+	  ],
+	  "keywordDavudShdniaName": [
+		"davudshadnia",
+		"davud shadnia",
+		"davud"
+	  ],
+	
+	  "keywordDavod": [
+		"davodtech",
+		"davod tech",
+		"davodteck",
+		"davod teck",
+		"davodtek",
+		"davod tek",
+		"davodteq",
+		"davod teq",
+		"davod tec",
+		"davodtec"
+	  ],
+	  "keywordDavodShdniaName": [
+		"davodshdnia",
+		"davod shadnia",
+		"shadnia",
+		"davod"
+	  ],
+	
+	  "keywordDawood": [
+		"dawoodtech",
+		"dawood tech",
+		"dawoodteck",
+		"dawood teck",
+		"dawoodtek",
+		"dawood tek",
+		"dawoodteq",
+		"dawood teq",
+		"dawood tec",
+		"dawoodtec"
+	  ],
+	  "keywordDawoodShadniaName": [
+		"dawoodshadnia",
+		"dawood shadnia",
+		"Dawood"
+	  ],
+	
+	  "keywordDawoud": [
+		"dawoudtech",
+		"dawoud tech",
+		"dawoudteck",
+		"dawoud teck",
+		"dawoudtek",
+		"dawoud tek",
+		"dawoudteq",
+		"dawoud teq",
+		"dawoud tec",
+		"dawoudtec"
+	  ],
+	  "keywordDawoudShadniaName": [
+		"dawoudshadnia",
+		"dawoud shadnia",
+		"dawoud"
+	  ],
+	
+	  "keywordDawuod": [
+		"dawuodtech",
+		"dawuod tech",
+		"dawuodteck",
+		"dawuod teck",
+		"dawuodtek",
+		"dawuod tek",
+		"dawuodteq",
+		"dawuod teq",
+		"dawuod tec",
+		"dawoudtec"
+	  ],
+	  "keywordDawuodShadniaName": [
+		"dawuodshadnia",
+		"dawuod shadnia",
+		"dawuod"
+	  ],
+	
+	  "keywordDawud": [
+		"dawudtech",
+		"dawud tech",
+		"dawudteck",
+		"dawud teck",
+		"dawudtek",
+		"dawud tek",
+		"dawudteq",
+		"dawud teq",
+		"dawud tec",
+		"dawudtec"
+	  ],
+	  "keywordDawudShadniaName": [
+		"dawudshadnia",
+		"dawud shadnia",
+		"dawud"
+	  ],
+	
+	  "keywordsPr": [
+		"داودتک",
+		"داوودتک",
+		"داوود تک",
+		"داود تک",
+		"سروو",
+		"سرو",
+		"استپ",
+		"بی رغبت",
+		"داود شادنیا",
+		"داوود شادنیا",
+		"داوود",
+		"شادنیا",
+		"داود",
+		"شادنیا",
+        "داودشادنیا",
+        "داوودشادنیا"
+	  ],
+	  "keywordsPrName": [
+		"داود شادنیا",
+		"داوود شادنیا",
+		"داوود",
+		"شادنیا",
+		"داود",
+		"شادنیا",
+        "داودشادنیا",
+        "داوودشادنیا"
+	  ]
+	}
+	</script>
+	
+	
+	
+
+	<!-- <div style="display:none;">davudtech,servo,step,reluctance,reluctant,'davud tech',davuodtech,davoodtech,'davood tech',davoodteck,'davood teck',davoodtek,'davood tek',davoodteq,'davood teq',davoudtech,'davoud tech',davoudteck,'davoud teck',davoudtek,'davoud tek,'davoudteq,'davoud teq'","davuodtech,'davuod tech',davuodteck,'davuod teck',davuodtek,'davuod tek','davuodteq,'davuod teq',davudtech,'davud tech',davudteck,'davud teck',davudtek,'davud tek','davudteq,'davud teq',davudtech,servo,step,reluctance,reluctant,'davud tech',davodtech,'davod tech',davodteck,'davod teck',davodtek,'davod tek','davodteq,'davod teq','davood tec',davoodtec,'davoud tec',davoudtec,'davuod tec',davuodtec,'davud tec',davudtec,'davod tec',davodtec,'dawood tec',dawoodtec,'dawoud tec',dawoudtec,'davuod tec',dawuodtec,'dawud tec',dawudtec,'dawod tec',dawodtec,داودتک, داوودتک,'داوود تک','داود تک',سرو,سروو, استپ,'بی رغبت',davoodshadnia,'davood shadnia',davood,davoudshadnia,'davoud shadnia',dvaoud,davuodshadnia,'davuod shadnia',davuod,shadna,davudshadnia,'davud shadnia',davud,davodshdnia,'davod shadnia',shadnia,davod,dawoodshadnia,'dawood shadnia',Dawood,dawoudshadnia,'dawoud shadnia',dawoud,dawuodshadnia,'dawuod shadnia',dawuod,dawudshadnia,'dawud shadnia',Dawud,dawodshadnia,'dawod shadnia',dawod,dawodshadnia,'dawod shadnia',dawod,داود شادنیا','داوود شادنیا',داوود,شادنیا,داود,شادنیا'</div> -->
+
+	
+<!-- KEYWORDS SECTION FINSHED FROM HERE -->	
+
+
+
+
+
+
+
+
+
+
+</head>
+<body>
+  <main id="app">
+    <section class="card" role="region" aria-label="Site unavailable">
+
+      <div>
+        <div class="headline">
+          <span class="badge" aria-hidden="true"><span class="status-dot"></span> DOWN</span>
+          <h1 class="big-down">We're having trouble connecting</h1>
+        </div>
+
+        <p class="muted">Our servers are temporarily unavailable. This might be due to maintenance, a network issue, or an unexpected error. We're already working on it.</p>
+
+        <div class="actions" aria-live="polite">
+          <button id="retryBtn" class="retry" aria-label="Retry connection">Retry <span id="retrySpinner" style="display:none;margin-left:8px" class="spinner" aria-hidden="true"></span></button>
+          <a href="mailto:test@gmail.com" id="contactBtn" class="contact" aria-label="Contact support">Contact support</a>
+        </div>
+
+        <div class="foot" id="foot">If this keeps happening, email <a href="mailto:support@example.com" style="color:inherit;text-decoration:underline">support@example.com</a> or check <a href="#" id="statusLink" style="color:inherit;text-decoration:underline">status page</a>.</div>
+      </div>
+
+      <div class="art" aria-hidden="true">
+        <div class="server-wrap" role="img" aria-label="Illustration of a server with a broken connection">
+          <svg class="clouds" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <g transform="translate(0,0)">
+              <path class="cloud" d="M52 92c-18 0-32 14-32 32s14 32 32 32h120c22 0 40-18 40-40s-18-40-40-40c-6 0-12 1-18 3"/>
+              <path class="bolt" d="M120 138l14 22h-16l6 28-26-28h16l-10-22z"/>
+            </g>
+          </svg>
+
+          <div class="gear" style="transform-origin:center;"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M50 32a18 18 0 1 0 0 36 18 18 0 1 0 0-36z" fill="#9fb8d7"/><path d="M92 52c0-2 0-4-0.2-6l6-4-8-14-8 2a34 34 0 0 0-6-4l-2-10H48l-2 10a34 34 0 0 0-6 4l-8-2-8 14 6 4c-0.2 2-0.2 4-0.2 6s0 4 0.2 6l-6 4 8 14 8-2c2 2 4 3 6 4l2 10h26l2-10c2-0.6 4-1.6 6-4l8 2 8-14-6-4c0.2-2 0.2-4 0.2-6z" fill="#cfeafc"/></svg></div>
+
+          <div class="server">
+            <div class="rack">
+              <div class="drive"><div class="led on" style="background:#ffb86b"></div><div style="flex:1;color:rgba(255,255,255,0.55);font-weight:600">API Gateway</div><div style="font-size:0.8rem;color:rgba(255,255,255,0.35)">ERR</div></div>
+              <div class="drive"><div class="led" style="background:#9bd1ff"></div><div style="flex:1;color:rgba(255,255,255,0.45)">Worker A</div><div style="font-size:0.8rem;color:rgba(255,255,255,0.35)">OK</div></div>
+              <div class="drive"><div class="led" style="background:#9bd1ff"></div><div style="flex:1;color:rgba(255,255,255,0.45)">Worker B</div><div style="font-size:0.8rem;color:rgba(255,255,255,0.35)">OK</div></div>
+              <div class="drive"><div class="led" style="background:#ff6b6b"></div><div style="flex:1;color:rgba(255,255,255,0.55);font-weight:600">DB</div><div style="font-size:0.8rem;color:rgba(255,255,255,0.35)">DOWN</div></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <script>
+    // Accessibility helpers & behavior
+    const retryBtn = document.getElementById('retryBtn');
+    const retrySpinner = document.getElementById('retrySpinner');
+    const foot = document.getElementById('foot');
+    const statusLink = document.getElementById('statusLink');
+
+    // status page placeholder — replace with your real status URL
+    statusLink.addEventListener('click', (e)=>{ e.preventDefault(); window.open('https://status.example.com','_blank'); });
+
+    // Try to fetch the site's root to see if it's back up
+    async function tryReconnect(){
+      retryBtn.setAttribute('disabled','');
+      retrySpinner.style.display = 'inline-block';
+      retryBtn.setAttribute('aria-busy', 'true');
+      let ok = false;
+      try{
+        // Attempt a lightweight HEAD request. If site blocks HEAD, falls back to GET.
+        const res = await fetch('/', {method:'HEAD', cache:'no-store'});
+        ok = res && (res.status >=200 && res.status < 400);
+      }catch(_){
+        try{
+          const res = await fetch('/', {method:'GET', cache:'no-store'});
+          ok = res && (res.status >=200 && res.status < 400);
+        }catch(e){ ok = false }
+      }
+
+      retrySpinner.style.display = 'none';
+      retryBtn.removeAttribute('disabled');
+      retryBtn.removeAttribute('aria-busy');
+
+      if(ok){
+        foot.textContent = 'Connection restored — reloading...';
+        setTimeout(()=> location.reload(true), 700);
+      }else{
+        // Increase clarity for the user
+        foot.innerHTML = 'Still down. <span style="color:#ffd3d3">We\'re working on it.</span> If the problem persists, contact support.';
+        // a little feedback animation on the badge
+        const badge = document.querySelector('.badge');
+        badge.animate([
+          { transform: 'translateY(0)' },
+          { transform: 'translateY(-6px)' },
+          { transform: 'translateY(0)' }
+        ], { duration: 550, iterations: 1 });
+      }
+    }
+
+    retryBtn.addEventListener('click', tryReconnect);
+
+    // Helpful keyboard access: press 'r' to retry
+    window.addEventListener('keydown', (e)=>{
+      if(e.key.toLowerCase() === 'r' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA'){
+        retryBtn.focus();
+        tryReconnect();
+      }
+    });
+
+    // small UX: try reconnect automatically once after a short delay
+    setTimeout(()=>{ const event = new Event('click'); /* don't auto-click if user prefers reduced motion */ if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; }, 2200);
+  </script>
+</body>
+</html>
